@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Block vs Inline Elements</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <h1>Block vs Inline Elements Experiment</h1>
+
+    <div class="block-element">
+      This is a DIV (Block element). I take up the whole width!
+    </div>
+    <p class="block-element">This is a Paragraph (Block element).</p>
+
+    <hr />
+
+    <span class="inline-element"> This is a SPAN (Inline element). </span>
+    <strong class="inline-element"> This is a STRONG tag (Inline). </strong>
+    <a href="#" class="inline-element">This is a Link (Inline).</a>
+    <section>
+      <h2>4. Display Property Experiment</h2>
+      <div class="display-demo block-to-inline">
+        DIV (Block to Inline-block)
+      </div>
+      <div class="display-demo block-to-inline">
+        DIV (Block to Inline-block)
+      </div>
+
+      <br /><br />
+
+      <span class="display-demo inline-to-block">SPAN (Inline to Block)</span>
+    </section>
+    <section>
+      <h2>Box-sizing Experiment</h2>
+      <div class="box-task content-box">
+        Content-box (Padding adds to width)
+      </div>
+
+      <div class="box-task border-box">Border-box (Padding stays inside)</div>
+    </section>
+    <section>
+      <h2>5. Float and Clear Practice</h2>
+      <div class="float-wrapper">
+        <div class="f-box f-left">Float Left</div>
+        <div class="f-box f-right">Float Right</div>
+        <div class="clear-box">
+          This block uses "clear: both" and starts on a new line.
+        </div>
+      </div>
+    </section>
+<section>
+    <h2>6. Overflow Experiment</h2>
+    <div class="overflow-wrapper">
+        <div class="o-box o-hidden">
+            <h3>Hidden</h3>
+            This is a very long text that should not fit in this small box. 
+            We are testing the hidden property to see how it cuts off and disappears from the view.
+        </div>
+
+        <div class="o-box o-scroll">
+            <h3>Scroll</h3>
+            This text is also very long, but here we use scroll. 
+            You can move the text up and down to read everything inside! 
+            This text is also very long, but here we use scroll.
+        </div>
+    </div>
+</section>
+<section class="position-section">
+    <h2>7. Positioning Elements</h2>
+
+    <div class="p-box p-relative">
+        I am Relative
+        <div class="p-box p-absolute">Absolute</div>
+    </div>
+
+    <div class="p-box p-sticky">I am Sticky (scroll to see)</div>
+
+    <div class="p-box p-fixed">Fixed</div>
+
+    <div style="height: 1000px; padding-top: 20px;">
+        <p>Scroll down to see how Sticky and Fixed behave!</p>
+    </div>
+</section>
+  </body>
+</html>
